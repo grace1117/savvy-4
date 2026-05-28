@@ -1,10 +1,9 @@
 {
-  "projectId": "constant-sector-p6tp2",
-  "appId": "1:390867748880:web:e9de46c069756bdf0c2295",
-  "apiKey": "AIzaSyCUQlm6H5KZfU62P2bQiGFFeBqk8D32OMA",
-  "authDomain": "constant-sector-p6tp2.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-442a7ef3-6fc3-4475-8d5d-dda902c97d16",
-  "storageBucket": "constant-sector-p6tp2.firebasestorage.app",
-  "messagingSenderId": "390867748880",
-  "measurementId": ""
-}
+  apiKey: "AIzaSyCU2-VHpPIoqmNJcICaVj2aA7a-jtFD9O4",
+  authDomain: "savvy-4.firebaseapp.com",
+  projectId: "savvy-4",
+  storageBucket: "savvy-4.firebasestorage.app",
+  messagingSenderId: "1040069201695",
+  appId: "1:1040069201695:web:b0ae3753f04e16486faa2a",
+  measurementId: "G-BY5XY5Q4NP"
+};
