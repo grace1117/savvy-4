@@ -1,9 +1,9 @@
 {
-  apiKey: "AIzaSyCU2-VHpPIoqmNJcICaVj2aA7a-jtFD9O4",
-  authDomain: "savvy-4.firebaseapp.com",
-  projectId: "savvy-4",
-  storageBucket: "savvy-4.firebasestorage.app",
-  messagingSenderId: "1040069201695",
-  appId: "1:1040069201695:web:b0ae3753f04e16486faa2a",
-  measurementId: "G-BY5XY5Q4NP"
+  "apiKey": "AIzaSyCU2-VHpPIoqmNJcICaVj2aA7a-jtFD9O4",
+  "authDomain": "savvy-4.firebaseapp.com",
+  "projectId": "savvy-4",
+  "storageBucket": "savvy-4.firebasestorage.app",
+  "messagingSenderId": "1040069201695",
+  "appId": "1:1040069201695:web:b0ae3753f04e16486faa2a",
+  "measurementId": "G-BY5XY5Q4NP"
 };
